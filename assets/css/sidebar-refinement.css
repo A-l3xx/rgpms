@@ -1,0 +1,22 @@
+/* RGPMS sidebar refinement — brand navy + blue, no gold */
+.app-sidebar { flex-basis: 258px !important; width:258px !important; min-width:258px !important; max-width:258px !important; background:#0f172a !important; }
+.sidebar-scroll { padding: 15px 12px 22px !important; scrollbar-width: thin; scrollbar-color:#334155 transparent; }
+.sidebar-section-title { margin: 15px 0 7px !important; padding: 0 12px !important; color:#8291ab !important; font-size:10px !important; letter-spacing:1.3px !important; line-height:1.8 !important; font-weight:700 !important; }
+.sidebar-section-title:first-child { margin-top: 4px !important; }
+.sidebar-section-title:not(:first-child) { padding-top:16px !important; border-top:1px solid rgba(148,163,184,.13) !important; }
+.sidebar-nav { gap:3px !important; margin:0 !important; padding:0 !important; }
+.sidebar-nav .nav-item { width:100%; }
+.sidebar-nav .nav-link { min-height:43px !important; padding: 10px 12px !important; gap: 13px !important; border-radius:10px !important; font-size:13px !important; font-weight:500 !important; letter-spacing:0 !important; color:#c5cfdf !important; white-space:nowrap; transition: background .18s ease,color .18s ease,transform .18s ease !important; }
+.sidebar-nav .nav-link span { overflow:hidden; text-overflow:ellipsis; }
+.sidebar-nav .nav-link i { font-size:17px !important; width:20px !important; flex:0 0 20px !important; color:#91a0ba !important; }
+.sidebar-nav .nav-link:hover { background:#1c2b47 !important; color:#fff !important; }
+.sidebar-nav .nav-link:hover i { color:#c6ddff !important; }
+.sidebar-nav .nav-link.active { background:#20345b !important; box-shadow:inset 3px 0 0 #3b82f6 !important; color:#fff !important; font-weight:650 !important; }
+.sidebar-nav .nav-link.active::before { display:none !important; }
+.sidebar-nav .nav-link.active i { color:#a9cbff !important; }
+.sidebar-nav .nav-link:focus-visible { outline:2px solid #93c5fd !important; outline-offset:2px; }
+.sidebar-user-wrap { padding:12px !important; border-top:1px solid rgba(148,163,184,.16) !important; background:#0c1426 !important; }
+.sidebar-user { padding:10px !important; border:1px solid rgba(148,163,184,.1) !important; }
+.sidebar-user .user-name { font-size:12px !important; }
+@media(max-width:991.98px){ .app-sidebar { max-width:min(290px,85vw) !important; width:min(290px,85vw) !important; min-width:0 !important; } }
+@media(prefers-reduced-motion:reduce){.sidebar-nav .nav-link{transition:none !important;}}

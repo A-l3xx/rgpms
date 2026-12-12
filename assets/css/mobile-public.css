@@ -1,0 +1,34 @@
+/* Public-facing responsive refinements. Loaded last to override legacy rules. */
+.rg-mobile-menu{display:none}
+@media(max-width:767.98px){
+  .app-navbar:has(.public-header-actions){height:68px!important;min-height:68px!important;position:relative;z-index:1100}
+  .app-navbar:has(.public-header-actions) .navbar-inner{padding:0 16px!important;gap:12px!important}
+  .app-navbar:has(.public-header-actions) .header-logo{height:43px!important;max-width:130px!important}
+  .public-header-actions{margin-left:auto;gap:10px!important;min-width:0}
+  .public-header-links{display:none!important}
+  .rg-mobile-menu{display:block;position:relative;order:2}
+  .rg-mobile-menu summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.22);border-radius:10px;color:#fff;cursor:pointer;list-style:none;font-size:1.55rem}
+  .rg-mobile-menu summary::-webkit-details-marker{display:none}
+  .rg-mobile-menu[open] summary{background:#263957}
+  .rg-mobile-menu-panel{position:absolute;right:0;top:calc(100% + 12px);width:min(300px,calc(100vw - 32px));background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:8px;box-shadow:0 18px 44px rgba(5,17,35,.25);z-index:1200}
+  .rg-mobile-menu-panel a{display:block;padding:13px 14px;border-radius:8px;text-decoration:none;color:#14253b;font-weight:650;font-size:.95rem}
+  .rg-mobile-menu-panel a:hover,.rg-mobile-menu-panel a[aria-current="page"]{background:#eff6ff;color:#1d4ed8}
+  .public-signin{order:1;display:flex!important;width:44px;height:44px;padding:0!important;justify-content:center;box-shadow:none!important}
+  .public-signin i:first-child{font-size:1.3rem}
+  .public-signin span,.public-signin i:not(:first-child){display:none!important}
+  .rg-refresh .rg-projects-hero.rg-home-banner{min-height:0!important;padding:55px 0 45px!important;margin:0!important;overflow:hidden}
+  .rg-refresh .rg-home-banner>.container{padding-left:20px!important;padding-right:20px!important}
+  .rg-refresh .rg-home-banner .rg-kick{display:block;font-size:.68rem!important;line-height:1.5;letter-spacing:.12em!important;overflow-wrap:anywhere}
+  .rg-refresh .rg-home-banner h1{font-size:clamp(2.15rem,8.5vw,3.5rem)!important;line-height:1.12!important;letter-spacing:-.045em!important;margin:20px 0!important;max-width:100%;overflow-wrap:normal}
+  .rg-refresh .rg-home-banner p:not(.rg-home-banner-credit){font-size:.98rem!important;line-height:1.65!important;margin:0 0 24px!important;max-width:35rem}
+  .rg-refresh .rg-home-banner-actions{display:flex!important;align-items:stretch!important;gap:10px!important;flex-wrap:wrap!important}
+  .rg-refresh .rg-home-banner-actions .rg-primary{padding:13px 17px!important;min-height:48px;justify-content:center;font-size:.94rem!important}
+  .rg-refresh .rg-home-banner-secondary{padding:12px 4px!important;min-height:48px;font-size:.94rem!important}
+  .rg-refresh .rg-home-banner-credit{font-size:.72rem!important;line-height:1.5!important;margin:22px 0 0!important;max-width:100%;overflow-wrap:break-word}
+  .rg-refresh .rg-ref-intro,.rg-refresh .rg-ref-services,.rg-refresh .rg-ref-process,.rg-refresh .rg-ref-projects,.rg-refresh .rg-ref-gallery,.rg-refresh .rg-ref-portal,.rg-refresh .rg-ref-final{overflow-x:clip}
+}
+@media(max-width:380px){
+  .rg-refresh .rg-home-banner h1{font-size:clamp(2rem,8vw,2.5rem)!important}
+  .rg-refresh .rg-home-banner-actions{flex-direction:column!important;align-items:stretch!important}
+  .rg-refresh .rg-home-banner-secondary{justify-content:center;width:100%}
+}

@@ -1,0 +1,35 @@
+/* RGPMS · Project workspace — brand-preserving component styles */
+.rg-project-workspace{--rp-navy:#0f172a;--rp-blue:#2563eb;--rp-border:#e1e8f1;color:#17253a;max-width:1320px;margin:0 auto;padding-bottom:3rem}
+.rg-project-workspace .rg-page-lead{display:flex;justify-content:space-between;gap:20px;align-items:center;margin:0 0 28px}
+.rg-project-workspace .rg-page-lead h1{font-size:clamp(1.7rem,2.4vw,2.3rem);font-weight:800;letter-spacing:-.035em;margin:5px 0 8px;color:#10213b}
+.rg-project-workspace .rg-page-lead p{color:#64748b;margin:0;line-height:1.65;max-width:780px}
+.rg-project-workspace .rg-section-eyebrow{font-size:.7rem!important;letter-spacing:.13em;font-weight:800;color:#2563eb!important;margin:12px 0 0!important}
+.rg-project-workspace .rg-back-link{display:inline-flex;gap:8px;align-items:center;text-decoration:none;font-weight:700;color:#475569;font-size:.85rem}
+.rg-project-workspace .rg-project-form{max-width:1080px;margin:auto;display:grid;gap:20px}
+.rg-project-workspace .rg-form-panel{background:#fff;border:1px solid var(--rp-border);border-radius:18px;box-shadow:0 12px 32px rgba(15,23,42,.045);padding:30px 34px}
+.rg-project-workspace .rg-form-panel-head{display:flex;align-items:center;gap:15px;border-bottom:1px solid #edf1f6;padding-bottom:22px;margin-bottom:24px}
+.rg-project-workspace .rg-form-panel-head h2{font-size:1.16rem;font-weight:800;color:#15253b;margin:0 0 4px}
+.rg-project-workspace .rg-form-panel-head p{font-size:.9rem;color:#69778a;margin:0;line-height:1.6}
+.rg-project-workspace .rg-panel-icon{width:46px;height:46px;border-radius:13px;display:flex;justify-content:center;align-items:center;background:#eff6ff;color:#2563eb;font-size:1.3rem;flex-shrink:0}
+.rg-project-workspace .form-label{font-size:.88rem;font-weight:700;color:#1e293b;margin-bottom:8px}
+.rg-project-workspace .form-control,.rg-project-workspace .form-select{min-height:48px;border-radius:11px;border:1px solid #dce4ef;background-color:#fff;padding:10px 14px;box-shadow:none;color:#1e293b}
+.rg-project-workspace textarea.form-control{min-height:115px}
+.rg-project-workspace .form-control:focus,.rg-project-workspace .form-select:focus{border-color:#3b82f6;box-shadow:0 0 0 .2rem rgba(59,130,246,.13)}
+.rg-project-workspace .form-text{color:#64748b;font-size:.78rem;line-height:1.55;margin-top:7px}
+.rg-project-workspace .rg-input-with-action{display:flex;gap:8px}
+.rg-project-workspace .rg-input-with-action .form-select{flex:1;min-width:0}
+.rg-project-workspace .rg-icon-link{width:48px;border-radius:11px;background:#eff6ff;color:#2563eb;display:grid;place-items:center;text-decoration:none;border:1px solid #d9e8ff;font-size:1.1rem}
+.rg-project-workspace .rg-icon-link:hover{background:#dbeafe}
+.rg-project-workspace .rg-setup-alert{display:flex;gap:18px;align-items:center;background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:20px 24px;margin:0 0 24px}
+.rg-project-workspace .rg-setup-alert>i{font-size:1.6rem;color:#2563eb}
+.rg-project-workspace .rg-setup-alert>div{flex:1}
+.rg-project-workspace .rg-setup-alert strong{color:#17345c}
+.rg-project-workspace .rg-setup-alert p{font-size:.85rem;color:#475569;margin:3px 0 0}
+.rg-project-workspace .rg-form-actions{display:flex;justify-content:flex-end;gap:12px;align-items:center;padding:8px 0}
+.rg-project-workspace .rg-form-actions .btn{padding:12px 22px;border-radius:10px;font-weight:750}
+.rg-project-workspace .rg-project-shortcuts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.rg-project-workspace .rg-project-shortcuts a{font-size:.86rem;font-weight:700;border:1px solid #dbe3f0;color:#28558a;text-decoration:none;border-radius:10px;padding:11px 15px;background:white}
+.rg-project-workspace .rg-project-shortcuts a i{margin-right:8px}
+.rg-project-workspace .rg-project-shortcuts a:hover{background:#eff6ff}
+.rg-project-workspace .card{border:1px solid #e6edf6!important}
+@media(max-width:767px){.rg-project-workspace .rg-form-panel{padding:22px 18px}.rg-project-workspace .rg-form-panel-head{align-items:flex-start}.rg-project-workspace .rg-setup-alert{flex-wrap:wrap}.rg-project-workspace .rg-setup-alert .btn{width:100%}}
